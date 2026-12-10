@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>/*CSS*/</style></head><body>
+<div id="scene"></div><div id="labels"></div>
+<header><b id="title"></b>
+<nav><button id="home">Home</button><button id="explore">Explore</button><button id="aboutBtn">About</button></nav>
+<div class="g"><button data-mode="dust" class="on">Dust Disk &amp; Shadows</button><button data-mode="galaxy">Galactic Cosmos</button></div>
+<div><button data-show="orbits" class="on">Orbits</button><button data-show="labels" class="on">Labels</button><button data-show="stars" class="on">Stars</button><button id="cinema">Cinema</button><button id="full">Fullscreen</button></div></header>
+<aside id="info" hidden></aside>
+<aside id="about" hidden><h2>About</h2><p>Drag to rotate, scroll or pinch to zoom, right-drag or two fingers to pan. Click a planet for details. Sizes and distances are not to scale.</p></aside>
+<footer><div class="g"><button data-layout="orbit" class="on">Orbiting</button><button data-layout="line">Lineup</button><button id="play">Pause</button>
+<label>Speed <input id="speed" type="range" min="0" max="5" step=".1"></label><label>Orbit <input id="orbit" type="range" min="0" max="3" step=".1" value="1"></label></div>
+<div class="g"><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button><button data-view="angle">Angled</button><button data-view="top">Top</button><button data-view="side">Side</button><button id="reset">Reset camera</button></div>
+<div class="g" id="chips"></div></footer>
+<script>/*THREE*/</script><script>/*ORBIT*/</script><script>/*DATA*/</script><script>/*GFX*/</script><script>/*APP*/</script></body></html>
